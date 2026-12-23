@@ -35,7 +35,7 @@
   },
   "homepage": "https://github.com/Marshalheri/Auto-Mart#readme",
   "dependencies": {
-    "@babel/runtime": "7.4.5",
+    "@babel/runtime": "7.26.10",
     "ajv": "5.5.2",
     "bcryptjs": "2.4.3",
     "body-parser": "1.19.0",
